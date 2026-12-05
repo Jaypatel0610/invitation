@@ -67,152 +67,159 @@
     <div id="invitation-wrapper" class="invitation-wrapper hidden">
         <div class="card">
 
-            <!-- Shared SVG Gradients -->
+            <!-- Shared SVG Gradients & Corner-Hugging Floral Vine -->
             <svg width="0" height="0" style="position:absolute;">
                 <defs>
                     <linearGradient id="goldStick" x1="0%" y1="0%" x2="100%" y2="100%">
-                        <stop offset="0%" stop-color="#fff0b8"/>
+                        <stop offset="0%" stop-color="#fff4c4"/>
                         <stop offset="50%" stop-color="#d4af37"/>
-                        <stop offset="100%" stop-color="#9e7419"/>
+                        <stop offset="100%" stop-color="#a1761b"/>
                     </linearGradient>
                     <linearGradient id="dialGold" x1="0%" y1="0%" x2="100%" y2="100%">
                         <stop offset="0%" stop-color="#fff4c4"/>
                         <stop offset="50%" stop-color="#d4af37"/>
                         <stop offset="100%" stop-color="#a87b1b"/>
                     </linearGradient>
-                    <radialGradient id="ivoryRose" cx="35%" cy="35%" r="70%">
-                        <stop offset="0%" stop-color="#ffffff"/>
-                        <stop offset="65%" stop-color="#f7ebd2"/>
-                        <stop offset="100%" stop-color="#d8be8a"/>
-                    </radialGradient>
-                    <radialGradient id="roseCore" cx="50%" cy="50%" r="55%">
-                        <stop offset="0%" stop-color="#d4af37"/>
-                        <stop offset="100%" stop-color="#f3dfae"/>
-                    </radialGradient>
-                    <radialGradient id="sapphirePetal" cx="35%" cy="35%" r="70%">
-                        <stop offset="0%" stop-color="#5a8bd6"/>
-                        <stop offset="60%" stop-color="#274c87"/>
-                        <stop offset="100%" stop-color="#13294d"/>
-                    </radialGradient>
-                    <linearGradient id="emeraldLeaf" x1="0%" y1="0%" x2="100%" y2="100%">
-                        <stop offset="0%" stop-color="#3f7a6c"/>
-                        <stop offset="100%" stop-color="#1a4038"/>
+                    <linearGradient id="leafBright" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#c3ead6"/>
+                        <stop offset="50%" stop-color="#84bfa3"/>
+                        <stop offset="100%" stop-color="#4e8a70"/>
                     </linearGradient>
+                    <linearGradient id="leafSoft" x1="0%" y1="100%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#9ad4b8"/>
+                        <stop offset="100%" stop-color="#5d9c80"/>
+                    </linearGradient>
+                    <radialGradient id="petalOuter" cx="35%" cy="30%" r="75%">
+                        <stop offset="0%" stop-color="#ffffff"/>
+                        <stop offset="55%" stop-color="#f9ecd9"/>
+                        <stop offset="100%" stop-color="#dfbfa0"/>
+                    </radialGradient>
+                    <radialGradient id="petalMid" cx="40%" cy="35%" r="70%">
+                        <stop offset="0%" stop-color="#fffaf2"/>
+                        <stop offset="60%" stop-color="#f5dfc6"/>
+                        <stop offset="100%" stop-color="#cfa27d"/>
+                    </radialGradient>
+                    <radialGradient id="petalInner" cx="45%" cy="45%" r="65%">
+                        <stop offset="0%" stop-color="#f3cfa8"/>
+                        <stop offset="65%" stop-color="#d89e73"/>
+                        <stop offset="100%" stop-color="#b5764c"/>
+                    </radialGradient>
+                    <radialGradient id="blossomGrad" cx="35%" cy="35%" r="70%">
+                        <stop offset="0%" stop-color="#ffffff"/>
+                        <stop offset="70%" stop-color="#eef5fb"/>
+                        <stop offset="100%" stop-color="#b7d0e6"/>
+                    </radialGradient>
+
+                    <!-- Corner-Hugging L-Shaped Bouquet (Extends Right & Downwards) -->
+                    <g id="cascading-bouquet">
+                        <!-- Extended Golden Lines: Rightward (Top Edge) & Downward (Left Edge) -->
+                        <g fill="none" stroke="url(#goldStick)" stroke-linecap="round">
+                            <!-- Long Rightward Golden Vine -->
+                            <path d="M12,12 C110,24 225,6 340,20 C390,26 425,16 452,12" stroke-width="2.2"/>
+                            <path d="M35,24 C135,44 215,24 315,34 C355,38 385,30 412,26" stroke-width="1.3" opacity="0.85"/>
+                            <!-- Long Downward Golden Vine -->
+                            <path d="M12,12 C24,110 6,225 20,340 C26,390 16,425 12,452" stroke-width="2.2"/>
+                            <path d="M24,35 C44,135 24,215 34,315 C38,355 30,385 26,412" stroke-width="1.3" opacity="0.85"/>
+                        </g>
+
+                        <!-- Golden Buds Along Both Extended Lines -->
+                        <g fill="url(#goldStick)">
+                            <!-- Rightward Golden Buds -->
+                            <ellipse cx="452" cy="12" rx="6" ry="2.8" transform="rotate(-8 452 12)"/>
+                            <ellipse cx="412" cy="26" rx="5" ry="2.5" transform="rotate(8 412 26)"/>
+                            <ellipse cx="342" cy="20" rx="5" ry="2.4" transform="rotate(-12 342 20)"/>
+                            <circle cx="278" cy="14" r="3.2"/>
+                            <circle cx="215" cy="31" r="2.8"/>
+                            <!-- Downward Golden Buds -->
+                            <ellipse cx="12" cy="452" rx="2.8" ry="6" transform="rotate(8 12 452)"/>
+                            <ellipse cx="26" cy="412" rx="2.5" ry="5" transform="rotate(-8 26 412)"/>
+                            <ellipse cx="20" cy="342" rx="2.4" ry="5" transform="rotate(12 20 342)"/>
+                            <circle cx="14" cy="278" r="3.2"/>
+                            <circle cx="31" cy="215" r="2.8"/>
+                        </g>
+
+                        <!-- Bright Sage & Eucalyptus Leaves -->
+                        <g stroke="#e0f7eb" stroke-width="0.6">
+                            <!-- Rightward Leaves -->
+                            <path d="M88,24 C115,2 158,6 176,26 C148,38 112,38 88,24 Z" fill="url(#leafBright)"/>
+                            <path d="M150,28 C176,14 210,20 222,38 C194,44 166,40 150,28 Z" fill="url(#leafSoft)"/>
+                            <path d="M232,18 C256,6 286,12 296,26 C272,32 246,28 232,18 Z" fill="url(#leafBright)"/>
+                            <path d="M312,24 C334,14 358,18 366,30 C346,34 324,32 312,24 Z" fill="url(#leafSoft)"/>
+
+                            <!-- Downward Leaves -->
+                            <path d="M24,88 C2,115 6,158 26,176 C38,148 38,112 24,88 Z" fill="url(#leafBright)"/>
+                            <path d="M28,150 C14,176 20,210 38,222 C44,194 40,166 28,150 Z" fill="url(#leafSoft)"/>
+                            <path d="M18,232 C6,256 12,286 26,296 C32,272 28,246 18,232 Z" fill="url(#leafBright)"/>
+                            <path d="M24,312 C14,334 18,358 30,366 C34,346 32,324 24,312 Z" fill="url(#leafSoft)"/>
+
+                            <!-- Corner Accent Leaves -->
+                            <path d="M74,62 C104,54 128,70 132,94 C104,96 82,84 74,62 Z" fill="url(#leafBright)"/>
+                            <path d="M62,74 C54,104 70,128 94,132 C96,104 84,82 62,74 Z" fill="url(#leafSoft)"/>
+                        </g>
+
+                        <!-- Hero Realistic Rose Anchored Tightly in Corner -->
+                        <g transform="translate(42, 42) scale(0.92)">
+                            <path d="M0,-46 C22,-50 42,-32 40,-10 C22,4 -22,4 -40,-10 C-42,-32 -22,-50 0,-46 Z" fill="url(#petalOuter)" stroke="#d9b896" stroke-width="0.7"/>
+                            <path d="M44,-14 C52,10 38,38 14,42 C-4,24 -4,-12 14,-30 C28,-34 40,-26 44,-14 Z" fill="url(#petalOuter)" stroke="#d9b896" stroke-width="0.7"/>
+                            <path d="M16,42 C-8,52 -38,38 -42,14 C-24,-4 12,-4 30,14 C34,28 26,38 16,42 Z" fill="url(#petalOuter)" stroke="#d9b896" stroke-width="0.7"/>
+                            <path d="M-44,12 C-52,-12 -36,-38 -12,-42 C6,-24 6,12 -12,30 C-26,34 -40,24 -44,12 Z" fill="url(#petalOuter)" stroke="#d9b896" stroke-width="0.7"/>
+                            <path d="M-26,-22 C-8,-38 22,-34 30,-12 C18,6 -12,8 -28,-6 C-32,-12 -30,-18 -26,-22 Z" fill="url(#petalMid)" stroke="#cca37e" stroke-width="0.7"/>
+                            <path d="M28,-12 C36,8 22,30 0,30 C-14,16 -10,-12 8,-22 C18,-22 24,-18 28,-12 Z" fill="url(#petalMid)" stroke="#cca37e" stroke-width="0.7"/>
+                            <path d="M10,30 C-12,36 -32,20 -30,-2 C-14,-14 12,-8 22,10 C22,20 18,26 10,30 Z" fill="url(#petalMid)" stroke="#cca37e" stroke-width="0.7"/>
+                            <path d="M-16,-12 C-4,-24 16,-20 19,-4 C18,12 4,20 -10,16 C-20,12 -22,-4 -16,-12 Z" fill="url(#petalInner)" stroke="#b8845c" stroke-width="0.8"/>
+                            <path d="M-9,-4 C-4,-13 9,-12 11,-2 C12,6 4,11 -4,9 C-9,6 -8,-2 -2,-4 C3,-6 7,-1 3,3 C1,5 -3,3 -1,0" fill="none" stroke="#fff6ea" stroke-width="1.4" stroke-linecap="round"/>
+                        </g>
+
+                        <!-- Secondary Rose (Downward) -->
+                        <g transform="translate(30, 126) scale(0.55)">
+                            <path d="M0,-44 C22,-48 40,-30 38,-8 C20,4 -20,4 -38,-8 C-40,-30 -22,-48 0,-44 Z" fill="url(#petalOuter)" stroke="#d9b896" stroke-width="0.8"/>
+                            <path d="M42,-12 C50,10 36,36 12,40 C-4,22 -4,-10 12,-28 C26,-32 38,-24 42,-12 Z" fill="url(#petalOuter)" stroke="#d9b896" stroke-width="0.8"/>
+                            <path d="M14,40 C-8,50 -36,36 -40,12 C-22,-4 10,-4 28,12 C32,26 24,36 14,40 Z" fill="url(#petalOuter)" stroke="#d9b896" stroke-width="0.8"/>
+                            <path d="M-42,10 C-50,-12 -34,-36 -10,-40 C6,-22 6,10 -10,28 C-24,32 -38,22 -42,10 Z" fill="url(#petalOuter)" stroke="#d9b896" stroke-width="0.8"/>
+                            <path d="M-15,-10 C-4,-22 14,-18 17,-4 C16,10 4,18 -9,14 C-18,10 -20,-3 -15,-10 Z" fill="url(#petalInner)" stroke="#b8845c" stroke-width="0.9"/>
+                            <path d="M-8,-3 C-3,-11 8,-10 10,-2 C10,5 3,10 -3,8 C-8,5 -7,-2 -2,-3" fill="none" stroke="#fff6ea" stroke-width="1.6" stroke-linecap="round"/>
+                        </g>
+
+                        <!-- Secondary Rose (Rightward) -->
+                        <g transform="translate(126, 30) scale(0.52)">
+                            <path d="M0,-44 C22,-48 40,-30 38,-8 C20,4 -20,4 -38,-8 C-40,-30 -22,-48 0,-44 Z" fill="url(#petalOuter)" stroke="#d9b896" stroke-width="0.8"/>
+                            <path d="M42,-12 C50,10 36,36 12,40 C-4,22 -4,-10 12,-28 C26,-32 38,-24 42,-12 Z" fill="url(#petalOuter)" stroke="#d9b896" stroke-width="0.8"/>
+                            <path d="M14,40 C-8,50 -36,36 -40,12 C-22,-4 10,-4 28,12 C32,26 24,36 14,40 Z" fill="url(#petalOuter)" stroke="#d9b896" stroke-width="0.8"/>
+                            <path d="M-42,10 C-50,-12 -34,-36 -10,-40 C6,-22 6,10 -10,28 C-24,32 -38,22 -42,10 Z" fill="url(#petalOuter)" stroke="#d9b896" stroke-width="0.8"/>
+                            <path d="M-15,-10 C-4,-22 14,-18 17,-4 C16,10 4,18 -9,14 C-18,10 -20,-3 -15,-10 Z" fill="url(#petalInner)" stroke="#b8845c" stroke-width="0.9"/>
+                            <path d="M-8,-3 C-3,-11 8,-10 10,-2 C10,5 3,10 -3,8 C-8,5 -7,-2 -2,-3" fill="none" stroke="#fff6ea" stroke-width="1.6" stroke-linecap="round"/>
+                        </g>
+
+                        <!-- Delicate Open Blossoms Along Both Directions -->
+                        <g transform="translate(205, 24) scale(0.72)">
+                            <ellipse cx="0" cy="-13" rx="8" ry="14" fill="url(#blossomGrad)" stroke="#d4af37" stroke-width="0.5"/>
+                            <ellipse cx="12" cy="-4" rx="8" ry="14" transform="rotate(72 12 -4)" fill="url(#blossomGrad)" stroke="#d4af37" stroke-width="0.5"/>
+                            <ellipse cx="8" cy="11" rx="8" ry="14" transform="rotate(144 8 11)" fill="url(#blossomGrad)" stroke="#d4af37" stroke-width="0.5"/>
+                            <ellipse cx="-8" cy="11" rx="8" ry="14" transform="rotate(216 -8 11)" fill="url(#blossomGrad)" stroke="#d4af37" stroke-width="0.5"/>
+                            <ellipse cx="-12" cy="-4" rx="8" ry="14" transform="rotate(288 -12 -4)" fill="url(#blossomGrad)" stroke="#d4af37" stroke-width="0.5"/>
+                            <circle cx="0" cy="0" r="4.8" fill="url(#goldStick)"/>
+                        </g>
+
+                        <g transform="translate(24, 205) scale(0.72)">
+                            <ellipse cx="0" cy="-13" rx="8" ry="14" fill="url(#blossomGrad)" stroke="#d4af37" stroke-width="0.5"/>
+                            <ellipse cx="12" cy="-4" rx="8" ry="14" transform="rotate(72 12 -4)" fill="url(#blossomGrad)" stroke="#d4af37" stroke-width="0.5"/>
+                            <ellipse cx="8" cy="11" rx="8" ry="14" transform="rotate(144 8 11)" fill="url(#blossomGrad)" stroke="#d4af37" stroke-width="0.5"/>
+                            <ellipse cx="-8" cy="11" rx="8" ry="14" transform="rotate(216 -8 11)" fill="url(#blossomGrad)" stroke="#d4af37" stroke-width="0.5"/>
+                            <ellipse cx="-12" cy="-4" rx="8" ry="14" transform="rotate(288 -12 -4)" fill="url(#blossomGrad)" stroke="#d4af37" stroke-width="0.5"/>
+                            <circle cx="0" cy="0" r="4.8" fill="url(#goldStick)"/>
+                        </g>
+                    </g>
                 </defs>
             </svg>
 
-            <!-- Botanical Floral Bouquet: Top Left -->
-            <svg class="floral floral-top-left" viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/svg">
-                <g fill="none" stroke="url(#goldStick)" stroke-linecap="round">
-                    <path d="M25,25 Q115,35 245,18" stroke-width="2.4"/>
-                    <path d="M135,30 Q175,55 215,62" stroke-width="1.8"/>
-                    <path d="M25,25 Q35,120 22,250" stroke-width="2.4"/>
-                    <path d="M30,135 Q62,175 78,225" stroke-width="1.8"/>
-                    <path d="M40,40 Q120,100 165,155" stroke-width="1.6"/>
-                </g>
-                <g fill="url(#goldStick)">
-                    <ellipse cx="248" cy="18" rx="6.5" ry="3.2" transform="rotate(-10 248 18)"/>
-                    <ellipse cx="218" cy="62" rx="5.5" ry="3" transform="rotate(15 218 62)"/>
-                    <ellipse cx="22" cy="253" rx="3.2" ry="6.5" transform="rotate(8 22 253)"/>
-                    <ellipse cx="79" cy="228" rx="3" ry="5.5" transform="rotate(-20 79 228)"/>
-                    <circle cx="168" cy="158" r="3.8"/>
-                    <circle cx="195" cy="36" r="3.2"/>
-                    <circle cx="46" cy="205" r="3.2"/>
-                </g>
-                <g>
-                    <path d="M110,45 C140,12 190,14 210,38 C180,55 135,58 110,45 Z" fill="url(#emeraldLeaf)" stroke="#d4af37" stroke-width="0.6"/>
-                    <path d="M45,115 C15,150 18,200 42,222 C60,190 62,142 45,115 Z" fill="url(#emeraldLeaf)" stroke="#d4af37" stroke-width="0.6"/>
-                    <path d="M90,95 C128,85 155,105 162,135 C128,138 100,122 90,95 Z" fill="url(#emeraldLeaf)" opacity="0.95"/>
-                    <path d="M72,125 C65,160 85,188 112,192 C115,160 100,132 72,125 Z" fill="url(#emeraldLeaf)" opacity="0.9"/>
-                </g>
-                <g>
-                    <g transform="translate(155, 62)">
-                        <ellipse cx="0" cy="-12" rx="10" ry="13" fill="url(#sapphirePetal)" stroke="#d4af37" stroke-width="0.5"/>
-                        <ellipse cx="12" cy="0" rx="13" ry="10" fill="url(#sapphirePetal)" stroke="#d4af37" stroke-width="0.5"/>
-                        <ellipse cx="0" cy="12" rx="10" ry="13" fill="url(#sapphirePetal)" stroke="#d4af37" stroke-width="0.5"/>
-                        <ellipse cx="-12" cy="0" rx="13" ry="10" fill="url(#sapphirePetal)" stroke="#d4af37" stroke-width="0.5"/>
-                        <circle cx="0" cy="0" r="4.5" fill="url(#goldStick)"/>
-                    </g>
-                    <g transform="translate(60, 152) scale(0.95)">
-                        <ellipse cx="0" cy="-12" rx="10" ry="13" fill="url(#sapphirePetal)" stroke="#d4af37" stroke-width="0.5"/>
-                        <ellipse cx="12" cy="0" rx="13" ry="10" fill="url(#sapphirePetal)" stroke="#d4af37" stroke-width="0.5"/>
-                        <ellipse cx="0" cy="12" rx="10" ry="13" fill="url(#sapphirePetal)" stroke="#d4af37" stroke-width="0.5"/>
-                        <ellipse cx="-12" cy="0" rx="13" ry="10" fill="url(#sapphirePetal)" stroke="#d4af37" stroke-width="0.5"/>
-                        <circle cx="0" cy="0" r="4.5" fill="url(#goldStick)"/>
-                    </g>
-                </g>
-                <g transform="translate(76, 74)">
-                    <path d="M0,-46 C26,-48 44,-24 34,0 C16,10 -16,10 -34,0 C-44,-24 -26,-48 0,-46 Z" fill="url(#ivoryRose)" stroke="#d4af37" stroke-width="0.8"/>
-                    <path d="M44,-12 C50,14 30,42 4,38 C-10,20 -10,-12 4,-30 C24,-38 40,-30 44,-12 Z" fill="url(#ivoryRose)" stroke="#d4af37" stroke-width="0.8"/>
-                    <path d="M12,44 C-14,50 -42,30 -38,4 C-20,-10 12,-10 30,4 C38,24 30,40 12,44 Z" fill="url(#ivoryRose)" stroke="#d4af37" stroke-width="0.8"/>
-                    <path d="M-44,12 C-50,-14 -30,-42 -4,-38 C10,-20 10,12 -4,30 C-24,38 -40,30 -44,12 Z" fill="url(#ivoryRose)" stroke="#d4af37" stroke-width="0.8"/>
-                    <circle cx="0" cy="0" r="26" fill="url(#ivoryRose)" stroke="#d4af37" stroke-width="0.9"/>
-                    <path d="M-20,-10 C-10,-26 16,-24 22,-6 C26,12 10,24 -8,20 C-22,16 -26,0 -20,-10 Z" fill="url(#roseCore)" stroke="#b88928" stroke-width="0.9"/>
-                    <path d="M-11,-5 C-5,-15 10,-14 13,-3 C15,7 5,14 -4,11 C-11,8 -10,-2 -3,-5 C3,-7 8,-1 4,4 C1,6 -3,4 -2,0" fill="none" stroke="#9e7419" stroke-width="1.4" stroke-linecap="round"/>
-                </g>
-                <g fill="#fff0b8">
-                    <circle cx="190" cy="82" r="3.5"/>
-                    <circle cx="202" cy="74" r="2.8"/>
-                    <circle cx="105" cy="175" r="3.5"/>
-                    <circle cx="145" cy="122" r="3"/>
-                </g>
+            <!-- Corner Floral Vine: Top Left -->
+            <svg class="floral floral-top-left" viewBox="0 0 460 460" preserveAspectRatio="xMinYMin meet" xmlns="http://www.w3.org/2000/svg">
+                <use href="#cascading-bouquet"/>
             </svg>
 
-            <!-- Botanical Floral Bouquet: Bottom Right -->
-            <svg class="floral floral-bottom-right" viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/svg">
-                <g fill="none" stroke="url(#goldStick)" stroke-linecap="round">
-                    <path d="M25,25 Q115,35 245,18" stroke-width="2.4"/>
-                    <path d="M135,30 Q175,55 215,62" stroke-width="1.8"/>
-                    <path d="M25,25 Q35,120 22,250" stroke-width="2.4"/>
-                    <path d="M30,135 Q62,175 78,225" stroke-width="1.8"/>
-                    <path d="M40,40 Q120,100 165,155" stroke-width="1.6"/>
-                </g>
-                <g fill="url(#goldStick)">
-                    <ellipse cx="248" cy="18" rx="6.5" ry="3.2" transform="rotate(-10 248 18)"/>
-                    <ellipse cx="218" cy="62" rx="5.5" ry="3" transform="rotate(15 218 62)"/>
-                    <ellipse cx="22" cy="253" rx="3.2" ry="6.5" transform="rotate(8 22 253)"/>
-                    <ellipse cx="79" cy="228" rx="3" ry="5.5" transform="rotate(-20 79 228)"/>
-                    <circle cx="168" cy="158" r="3.8"/>
-                    <circle cx="195" cy="36" r="3.2"/>
-                    <circle cx="46" cy="205" r="3.2"/>
-                </g>
-                <g>
-                    <path d="M110,45 C140,12 190,14 210,38 C180,55 135,58 110,45 Z" fill="url(#emeraldLeaf)" stroke="#d4af37" stroke-width="0.6"/>
-                    <path d="M45,115 C15,150 18,200 42,222 C60,190 62,142 45,115 Z" fill="url(#emeraldLeaf)" stroke="#d4af37" stroke-width="0.6"/>
-                    <path d="M90,95 C128,85 155,105 162,135 C128,138 100,122 90,95 Z" fill="url(#emeraldLeaf)" opacity="0.95"/>
-                    <path d="M72,125 C65,160 85,188 112,192 C115,160 100,132 72,125 Z" fill="url(#emeraldLeaf)" opacity="0.9"/>
-                </g>
-                <g>
-                    <g transform="translate(155, 62)">
-                        <ellipse cx="0" cy="-12" rx="10" ry="13" fill="url(#sapphirePetal)" stroke="#d4af37" stroke-width="0.5"/>
-                        <ellipse cx="12" cy="0" rx="13" ry="10" fill="url(#sapphirePetal)" stroke="#d4af37" stroke-width="0.5"/>
-                        <ellipse cx="0" cy="12" rx="10" ry="13" fill="url(#sapphirePetal)" stroke="#d4af37" stroke-width="0.5"/>
-                        <ellipse cx="-12" cy="0" rx="13" ry="10" fill="url(#sapphirePetal)" stroke="#d4af37" stroke-width="0.5"/>
-                        <circle cx="0" cy="0" r="4.5" fill="url(#goldStick)"/>
-                    </g>
-                    <g transform="translate(60, 152) scale(0.95)">
-                        <ellipse cx="0" cy="-12" rx="10" ry="13" fill="url(#sapphirePetal)" stroke="#d4af37" stroke-width="0.5"/>
-                        <ellipse cx="12" cy="0" rx="13" ry="10" fill="url(#sapphirePetal)" stroke="#d4af37" stroke-width="0.5"/>
-                        <ellipse cx="0" cy="12" rx="10" ry="13" fill="url(#sapphirePetal)" stroke="#d4af37" stroke-width="0.5"/>
-                        <ellipse cx="-12" cy="0" rx="13" ry="10" fill="url(#sapphirePetal)" stroke="#d4af37" stroke-width="0.5"/>
-                        <circle cx="0" cy="0" r="4.5" fill="url(#goldStick)"/>
-                    </g>
-                </g>
-                <g transform="translate(76, 74)">
-                    <path d="M0,-46 C26,-48 44,-24 34,0 C16,10 -16,10 -34,0 C-44,-24 -26,-48 0,-46 Z" fill="url(#ivoryRose)" stroke="#d4af37" stroke-width="0.8"/>
-                    <path d="M44,-12 C50,14 30,42 4,38 C-10,20 -10,-12 4,-30 C24,-38 40,-30 44,-12 Z" fill="url(#ivoryRose)" stroke="#d4af37" stroke-width="0.8"/>
-                    <path d="M12,44 C-14,50 -42,30 -38,4 C-20,-10 12,-10 30,4 C38,24 30,40 12,44 Z" fill="url(#ivoryRose)" stroke="#d4af37" stroke-width="0.8"/>
-                    <path d="M-44,12 C-50,-14 -30,-42 -4,-38 C10,-20 10,12 -4,30 C-24,38 -40,30 -44,12 Z" fill="url(#ivoryRose)" stroke="#d4af37" stroke-width="0.8"/>
-                    <circle cx="0" cy="0" r="26" fill="url(#ivoryRose)" stroke="#d4af37" stroke-width="0.9"/>
-                    <path d="M-20,-10 C-10,-26 16,-24 22,-6 C26,12 10,24 -8,20 C-22,16 -26,0 -20,-10 Z" fill="url(#roseCore)" stroke="#b88928" stroke-width="0.9"/>
-                    <path d="M-11,-5 C-5,-15 10,-14 13,-3 C15,7 5,14 -4,11 C-11,8 -10,-2 -3,-5 C3,-7 8,-1 4,4 C1,6 -3,4 -2,0" fill="none" stroke="#9e7419" stroke-width="1.4" stroke-linecap="round"/>
-                </g>
-                <g fill="#fff0b8">
-                    <circle cx="190" cy="82" r="3.5"/>
-                    <circle cx="202" cy="74" r="2.8"/>
-                    <circle cx="105" cy="175" r="3.5"/>
-                    <circle cx="145" cy="122" r="3"/>
-                </g>
+            <!-- Corner Floral Vine: Bottom Right -->
+            <svg class="floral floral-bottom-right" viewBox="0 0 460 460" preserveAspectRatio="xMinYMin meet" xmlns="http://www.w3.org/2000/svg">
+                <use href="#cascading-bouquet"/>
             </svg>
 
             <!-- Inner Gold Frame -->
@@ -393,7 +400,7 @@
 
         // ==================== LIVE CHRONOMETER COUNTDOWN ====================
         const eventDate = new Date('2026-12-13T10:00:00+05:30').getTime();
-        const RING_CIRCUMFERENCE = 2 * Math.PI * 42; // 263.89
+        const RING_CIRCUMFERENCE = 2 * Math.PI * 42;
 
         function setRingProgress(elementId, value, max) {
             const el = document.getElementById(elementId);
