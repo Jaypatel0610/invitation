@@ -346,37 +346,38 @@ body {
     overflow: hidden;
 }
 
+/* Corner-Hugging L-Shaped Floral Vines */
 .floral {
     position: absolute;
-    width: 120px;
-    height: 120px;
+    width: 230px;
+    height: 230px;
     pointer-events: none;
     z-index: 3;
-    filter: drop-shadow(0 5px 10px rgba(0, 0, 0, 0.5));
+    filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.48));
 }
 
 .floral-top-left {
-    top: -12px;
-    left: -12px;
+    top: 0;
+    left: 0;
     transform-origin: top left;
-    animation: swayTop 6s ease-in-out infinite;
+    animation: swayTop 6.5s ease-in-out infinite;
 }
 
 .floral-bottom-right {
-    bottom: -12px;
-    right: -12px;
+    bottom: 0;
+    right: 0;
     transform-origin: bottom right;
-    animation: swayBottom 6s ease-in-out infinite;
+    animation: swayBottom 6.5s ease-in-out infinite;
 }
 
 @keyframes swayTop {
     0%, 100% { transform: rotate(0deg) scale(1); }
-    50% { transform: rotate(2.8deg) scale(1.025); }
+    50% { transform: rotate(1.8deg) scale(1.015); }
 }
 
 @keyframes swayBottom {
     0%, 100% { transform: rotate(180deg) scale(1); }
-    50% { transform: rotate(182.8deg) scale(1.025); }
+    50% { transform: rotate(181.8deg) scale(1.015); }
 }
 
 .inner-border {
@@ -938,8 +939,8 @@ body {
     }
 
     .floral {
-        width: 210px;
-        height: 210px;
+        width: 340px;
+        height: 340px;
     }
 
     .chronometer-grid {
