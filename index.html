@@ -18,7 +18,7 @@
         <source src="kesariya.mp3.mp3" type="audio/mpeg">
     </audio>
 
-    <!-- Falling Gold & Ivory Petals -->
+    <!-- Falling Petals Layer -->
     <div id="petals-container" class="petals-container"></div>
 
     <!-- Floating Music Toggle Button -->
@@ -74,6 +74,11 @@
                         <stop offset="0%" stop-color="#fff0b8"/>
                         <stop offset="50%" stop-color="#d4af37"/>
                         <stop offset="100%" stop-color="#9e7419"/>
+                    </linearGradient>
+                    <linearGradient id="dialGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#fff4c4"/>
+                        <stop offset="50%" stop-color="#d4af37"/>
+                        <stop offset="100%" stop-color="#a87b1b"/>
                     </linearGradient>
                     <radialGradient id="ivoryRose" cx="35%" cy="35%" r="70%">
                         <stop offset="0%" stop-color="#ffffff"/>
@@ -242,65 +247,133 @@
                     </div>
                 </section>
 
-                <!-- Live Countdown Box -->
-                <section class="countdown-section">
-                    <p class="countdown-title">Counting Down to the Celebration</p>
-                    <div class="countdown-grid" id="countdown-grid">
-                        <div class="time-box">
-                            <span class="time-num" id="cd-days">00</span>
-                            <span class="time-label">Days</span>
+                <!-- ==================== 1st: ROYAL EDITORIAL DATE & TIME ==================== -->
+                <section class="royal-date-section">
+                    <p class="date-kicker">SAVE THE AUSPICIOUS DATE</p>
+
+                    <div class="editorial-date-grid">
+                        <div class="ed-side">
+                            <span class="ed-day">SUNDAY</span>
+                            <span class="ed-sub">MORNING</span>
                         </div>
-                        <div class="time-box">
-                            <span class="time-num" id="cd-hours">00</span>
-                            <span class="time-label">Hours</span>
+
+                        <div class="ed-center">
+                            <span class="ed-month">DECEMBER</span>
+                            <span class="ed-num">13</span>
+                            <span class="ed-year">2026</span>
                         </div>
-                        <div class="time-box">
-                            <span class="time-num" id="cd-mins">00</span>
-                            <span class="time-label">Mins</span>
-                        </div>
-                        <div class="time-box">
-                            <span class="time-num" id="cd-secs">00</span>
-                            <span class="time-label">Secs</span>
+
+                        <div class="ed-side">
+                            <span class="ed-day">10:00 AM</span>
+                            <span class="ed-sub">ONWARDS</span>
                         </div>
                     </div>
                 </section>
 
-                <!-- Date & Time (Side-by-Side even on Phones) -->
-                <section class="schedule-section">
-                    <div class="info-box">
-                        <span class="label">Date</span>
-                        <p class="value">Sunday,<br>13<sup>th</sup> December 2026</p>
+                <!-- ==================== 2nd: LUXURY CHRONOMETER COUNTDOWN ==================== -->
+                <section class="luxury-countdown">
+                    <div class="section-ornament">
+                        <span>✦</span>
+                        <p class="countdown-title">The Countdown Begins</p>
+                        <span>✦</span>
                     </div>
-                    <div class="vertical-line"></div>
-                    <div class="info-box">
-                        <span class="label">Time</span>
-                        <p class="value">10:00 AM<br>onwards</p>
+
+                    <div class="chronometer-grid" id="countdown-grid">
+                        <!-- Days Dial -->
+                        <div class="dial-wrap">
+                            <svg class="dial-svg" viewBox="0 0 100 100">
+                                <circle class="ring-track" cx="50" cy="50" r="42"></circle>
+                                <circle class="ring-progress" id="ring-days" cx="50" cy="50" r="42"></circle>
+                            </svg>
+                            <div class="dial-content">
+                                <span class="time-num" id="cd-days">00</span>
+                                <span class="time-label">Days</span>
+                            </div>
+                        </div>
+
+                        <!-- Hours Dial -->
+                        <div class="dial-wrap">
+                            <svg class="dial-svg" viewBox="0 0 100 100">
+                                <circle class="ring-track" cx="50" cy="50" r="42"></circle>
+                                <circle class="ring-progress" id="ring-hours" cx="50" cy="50" r="42"></circle>
+                            </svg>
+                            <div class="dial-content">
+                                <span class="time-num" id="cd-hours">00</span>
+                                <span class="time-label">Hours</span>
+                            </div>
+                        </div>
+
+                        <!-- Minutes Dial -->
+                        <div class="dial-wrap">
+                            <svg class="dial-svg" viewBox="0 0 100 100">
+                                <circle class="ring-track" cx="50" cy="50" r="42"></circle>
+                                <circle class="ring-progress" id="ring-mins" cx="50" cy="50" r="42"></circle>
+                            </svg>
+                            <div class="dial-content">
+                                <span class="time-num" id="cd-mins">00</span>
+                                <span class="time-label">Mins</span>
+                            </div>
+                        </div>
+
+                        <!-- Seconds Dial -->
+                        <div class="dial-wrap dial-secs">
+                            <svg class="dial-svg" viewBox="0 0 100 100">
+                                <circle class="ring-track" cx="50" cy="50" r="42"></circle>
+                                <circle class="ring-progress" id="ring-secs" cx="50" cy="50" r="42"></circle>
+                            </svg>
+                            <div class="dial-content">
+                                <span class="time-num" id="cd-secs">00</span>
+                                <span class="time-label">Secs</span>
+                            </div>
+                        </div>
                     </div>
                 </section>
 
-                <!-- Venue -->
-                <section class="venue-section">
-                    <span class="venue-label">VENUE</span>
+                <!-- ==================== ROYAL ARCHED VENUE PAVILION ==================== -->
+                <section class="luxury-venue-card">
+                    <div class="venue-pin">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                    </div>
+                    <p class="venue-kicker">THE VENUE</p>
                     <h3 class="venue-title">Aarohi Vivianna – Club House</h3>
+                    <div class="venue-hairline"><span>❖</span></div>
                     <p class="venue-address">
                         A-703, Aarohi Vivianna, Aarohi Club Road,<br>
-                        Near Swastik Party Plot, Ghuma, Ahmedabad – 380058.
+                        Near Swastik Party Plot, Ghuma,<br>
+                        Ahmedabad – 380058.
                     </p>
                     <div class="venue-note">
-                        The ceremony will be held at the Club House.
+                        ✦ The ceremony will be held at the Club House ✦
                     </div>
                     <br>
                     <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Aarohi+Vivianna+Ghuma+Ahmedabad+380058" target="_blank">
-                        Open in Google Maps
+                        OPEN IN GOOGLE MAPS
                     </a>
                 </section>
 
-                <!-- Closing -->
-                <footer class="footer">
-                    <div class="divider"><span>❦</span></div>
+                <!-- ==================== PUSHPA VARSHA / SHOWER BLESSINGS ==================== -->
+                <section class="blessing-section">
+                    <p class="blessing-kicker">PUSHPA VARSHA</p>
+                    <h2 class="blessing-heading">Shower Your Blessings</h2>
+                    <div class="divider"><span>✦</span></div>
+                    <p class="blessing-sub">
+                        Tap below to shower rose & marigold petals upon<br>Vishwa & Kushang.
+                    </p>
+
+                    <button id="blessing-btn" class="blessing-btn" type="button">
+                        🌸 SHOWER BLESSINGS
+                    </button>
+                </section>
+
+                <!-- ==================== GRAND FOOTER ==================== -->
+                <footer class="grand-footer">
+                    <h2 class="footer-names">Vishwa & Kushang</h2>
+                    <p class="footer-families">PATEL FAMILY  •  DWIVEDI FAMILY</p>
                     <p class="closing-text">
-                        We look forward to your esteemed presence as we celebrate this special milestone,
-                        and seek your blessings to grace the beginning of this beautiful new journey.
+                        Your presence and blessings are the greatest gift to us.
                     </p>
                 </footer>
             </div>
@@ -315,10 +388,19 @@
         const music = document.getElementById('bg-music');
         const musicToggle = document.getElementById('music-toggle');
         const petalsContainer = document.getElementById('petals-container');
+        const blessingBtn = document.getElementById('blessing-btn');
         let isOpened = false;
 
-        // ==================== LIVE COUNTDOWN TIMER ====================
+        // ==================== LIVE CHRONOMETER COUNTDOWN ====================
         const eventDate = new Date('2026-12-13T10:00:00+05:30').getTime();
+        const RING_CIRCUMFERENCE = 2 * Math.PI * 42; // 263.89
+
+        function setRingProgress(elementId, value, max) {
+            const el = document.getElementById(elementId);
+            if (!el) return;
+            const ratio = Math.max(0, Math.min(1, value / max));
+            el.style.strokeDashoffset = RING_CIRCUMFERENCE * (1 - ratio);
+        }
 
         function updateCountdown() {
             const now = new Date().getTime();
@@ -339,29 +421,44 @@
             document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
             document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
             document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+
+            setRingProgress('ring-days', days, 30);
+            setRingProgress('ring-hours', hours, 24);
+            setRingProgress('ring-mins', mins, 60);
+            setRingProgress('ring-secs', secs, 60);
         }
 
         updateCountdown();
         setInterval(updateCountdown, 1000);
 
-        // ==================== FALLING PETALS ====================
-        function startPetals() {
-            const colors = ['#f3d98b', '#d4af37', '#fff8e7', '#6c9be0', '#e8c66a'];
-            setInterval(() => {
-                const petal = document.createElement('div');
-                petal.classList.add('falling-petal');
-                petal.style.left = Math.random() * 100 + 'vw';
-                petal.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
-                const size = 8 + Math.random() * 9;
-                petal.style.width = size + 'px';
-                petal.style.height = (size * 1.35) + 'px';
-                const duration = 6 + Math.random() * 5;
-                petal.style.animationDuration = duration + 's';
-                petalsContainer.appendChild(petal);
+        // ==================== PETAL GENERATOR ====================
+        function spawnPetal(colors, fast = false) {
+            const petal = document.createElement('div');
+            petal.classList.add('falling-petal');
+            petal.style.left = Math.random() * 100 + 'vw';
+            petal.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+            const size = fast ? (10 + Math.random() * 10) : (8 + Math.random() * 8);
+            petal.style.width = size + 'px';
+            petal.style.height = (size * 1.35) + 'px';
+            const duration = fast ? (2.6 + Math.random() * 2.2) : (6 + Math.random() * 5);
+            petal.style.animationDuration = duration + 's';
+            petalsContainer.appendChild(petal);
 
-                setTimeout(() => petal.remove(), duration * 1000);
-            }, 550);
+            setTimeout(() => petal.remove(), duration * 1000);
         }
+
+        function startAmbientPetals() {
+            const ambientColors = ['#f3d98b', '#d4af37', '#fff8e7', '#6c9be0'];
+            setInterval(() => spawnPetal(ambientColors, false), 650);
+        }
+
+        // ==================== SHOWER BLESSINGS ====================
+        blessingBtn.addEventListener('click', () => {
+            const pushpaColors = ['#e63946', '#ff4d6d', '#ff9f1c', '#ffbf00', '#ffd166', '#f72585'];
+            for (let i = 0; i < 30; i++) {
+                setTimeout(() => spawnPetal(pushpaColors, true), i * 45);
+            }
+        });
 
         // ==================== ENVELOPE & MUSIC ====================
         function openInvitation() {
@@ -383,7 +480,7 @@
                     coverScreen.style.display = 'none';
                     invitationWrapper.classList.remove('hidden');
                     musicToggle.classList.remove('hidden');
-                    startPetals();
+                    startAmbientPetals();
                 }, 600);
             }, 1100);
         }
